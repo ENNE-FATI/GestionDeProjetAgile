@@ -1,6 +1,7 @@
 package ma.gestion.gestiondeprojetagile.service;
 
-import ma.gestion.gestiondeprojetagile.dto.*;
+import ma.gestion.gestiondeprojetagile.dto.requests.UserStoryRequest;
+import ma.gestion.gestiondeprojetagile.dto.responces.UserStoryResponse;
 import ma.gestion.gestiondeprojetagile.enums.MoSCoW;
 import ma.gestion.gestiondeprojetagile.enums.Statut;
 import java.util.List;

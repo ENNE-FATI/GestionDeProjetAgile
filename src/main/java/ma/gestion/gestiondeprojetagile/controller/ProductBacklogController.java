@@ -2,7 +2,9 @@ package ma.gestion.gestiondeprojetagile.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import ma.gestion.gestiondeprojetagile.dto.*;
+import ma.gestion.gestiondeprojetagile.dto.requests.ProductBacklogRequest;
+import ma.gestion.gestiondeprojetagile.dto.responces.ProductBacklogResponse;
+import ma.gestion.gestiondeprojetagile.dto.responces.UserStoryResponse;
 import ma.gestion.gestiondeprojetagile.enums.MoSCoW;
 import ma.gestion.gestiondeprojetagile.service.ProductBacklogService;
 import ma.gestion.gestiondeprojetagile.service.UserStoryService;

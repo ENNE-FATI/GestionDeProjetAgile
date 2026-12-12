@@ -1,6 +1,13 @@
 package ma.gestion.gestiondeprojetagile.mapper;
 
-import ma.gestion.gestiondeprojetagile.dto.*;
+import ma.gestion.gestiondeprojetagile.dto.requests.EpicRequest;
+import ma.gestion.gestiondeprojetagile.dto.requests.ProductBacklogRequest;
+import ma.gestion.gestiondeprojetagile.dto.requests.ProjetRequest;
+import ma.gestion.gestiondeprojetagile.dto.requests.UserStoryRequest;
+import ma.gestion.gestiondeprojetagile.dto.responces.EpicResponse;
+import ma.gestion.gestiondeprojetagile.dto.responces.ProductBacklogResponse;
+import ma.gestion.gestiondeprojetagile.dto.responces.ProjetResponse;
+import ma.gestion.gestiondeprojetagile.dto.responces.UserStoryResponse;
 import ma.gestion.gestiondeprojetagile.entity.*;
 import org.springframework.stereotype.Component;
 

@@ -1,6 +1,8 @@
 package ma.gestion.gestiondeprojetagile.service;
 
-import ma.gestion.gestiondeprojetagile.dto.*;
+import ma.gestion.gestiondeprojetagile.dto.requests.ProductBacklogRequest;
+import ma.gestion.gestiondeprojetagile.dto.responces.ProductBacklogResponse;
+
 import java.util.List;
 
 public interface ProductBacklogService {

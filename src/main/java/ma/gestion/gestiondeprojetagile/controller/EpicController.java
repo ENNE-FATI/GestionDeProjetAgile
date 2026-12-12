@@ -2,7 +2,9 @@ package ma.gestion.gestiondeprojetagile.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import ma.gestion.gestiondeprojetagile.dto.*;
+import ma.gestion.gestiondeprojetagile.dto.requests.EpicRequest;
+import ma.gestion.gestiondeprojetagile.dto.responces.EpicResponse;
+import ma.gestion.gestiondeprojetagile.dto.responces.UserStoryResponse;
 import ma.gestion.gestiondeprojetagile.service.EpicService;
 import ma.gestion.gestiondeprojetagile.service.UserStoryService;
 import org.springframework.http.HttpStatus;

@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Configuration locale (contient le mot de passe MySQL)
+src/main/resources/application.properties
+
+# Fichiers de logs
+logs/
+*.log

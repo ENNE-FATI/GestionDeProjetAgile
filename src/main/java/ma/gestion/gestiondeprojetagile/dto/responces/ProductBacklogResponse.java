@@ -1,3 +1,3 @@
-package ma.gestion.gestiondeprojetagile.dto;
+package ma.gestion.gestiondeprojetagile.dto.responces;
 
 public record ProductBacklogResponse(Long id, String nom, Long projetId) {}

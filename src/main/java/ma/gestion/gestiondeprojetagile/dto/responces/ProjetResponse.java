@@ -1,4 +1,4 @@
-package ma.gestion.gestiondeprojetagile.dto;
+package ma.gestion.gestiondeprojetagile.dto.responces;
 
 import java.time.LocalDate;
 

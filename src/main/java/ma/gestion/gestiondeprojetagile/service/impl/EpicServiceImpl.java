@@ -2,7 +2,8 @@ package ma.gestion.gestiondeprojetagile.service.impl;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import ma.gestion.gestiondeprojetagile.dto.*;
+import ma.gestion.gestiondeprojetagile.dto.requests.EpicRequest;
+import ma.gestion.gestiondeprojetagile.dto.responces.EpicResponse;
 import ma.gestion.gestiondeprojetagile.entity.*;
 import ma.gestion.gestiondeprojetagile.exception.BusinessRuleException;
 import ma.gestion.gestiondeprojetagile.exception.ResourceNotFoundException;

@@ -1,6 +1,8 @@
 package ma.gestion.gestiondeprojetagile.service;
 
-import ma.gestion.gestiondeprojetagile.dto.*;
+import ma.gestion.gestiondeprojetagile.dto.requests.EpicRequest;
+import ma.gestion.gestiondeprojetagile.dto.responces.EpicResponse;
+
 import java.util.List;
 
 public interface EpicService {

@@ -2,7 +2,10 @@ package ma.gestion.gestiondeprojetagile.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import ma.gestion.gestiondeprojetagile.dto.*;
+import ma.gestion.gestiondeprojetagile.dto.requests.PrioriteRequest;
+import ma.gestion.gestiondeprojetagile.dto.requests.StatutRequest;
+import ma.gestion.gestiondeprojetagile.dto.requests.UserStoryRequest;
+import ma.gestion.gestiondeprojetagile.dto.responces.UserStoryResponse;
 import ma.gestion.gestiondeprojetagile.service.UserStoryService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

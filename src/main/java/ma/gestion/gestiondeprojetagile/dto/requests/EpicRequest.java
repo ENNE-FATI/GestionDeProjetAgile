@@ -1,4 +1,4 @@
-package ma.gestion.gestiondeprojetagile.dto;
+package ma.gestion.gestiondeprojetagile.dto.requests;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;

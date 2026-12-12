@@ -2,7 +2,8 @@ package ma.gestion.gestiondeprojetagile.service.impl;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import ma.gestion.gestiondeprojetagile.dto.*;
+import ma.gestion.gestiondeprojetagile.dto.requests.ProductBacklogRequest;
+import ma.gestion.gestiondeprojetagile.dto.responces.ProductBacklogResponse;
 import ma.gestion.gestiondeprojetagile.entity.ProductBacklog;
 import ma.gestion.gestiondeprojetagile.entity.Projet;
 import ma.gestion.gestiondeprojetagile.exception.BusinessRuleException;
