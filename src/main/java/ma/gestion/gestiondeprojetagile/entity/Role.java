@@ -4,7 +4,10 @@ import jakarta.persistence.*;
 import lombok.*;
 import ma.gestion.gestiondeprojetagile.enums.TypeRole;
 
-@Entity @Getter @Setter @Builder @NoArgsConstructor @AllArgsConstructor
+@Entity
+// Un seul rôle par utilisateur et par projet (aussi garanti en base de données)
+@Table(uniqueConstraints = @UniqueConstraint(name = "uk_role_user_projet", columnNames = {"user_id", "projet_id"}))
+@Getter @Setter @Builder @NoArgsConstructor @AllArgsConstructor
 public class Role {
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
