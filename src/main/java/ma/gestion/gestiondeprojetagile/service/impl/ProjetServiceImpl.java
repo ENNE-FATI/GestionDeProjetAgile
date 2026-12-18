@@ -3,7 +3,7 @@ package ma.gestion.gestiondeprojetagile.service.impl;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import ma.gestion.gestiondeprojetagile.dto.requests.ProjetRequest;
-import ma.gestion.gestiondeprojetagile.dto.responces.ProjetResponse;
+import ma.gestion.gestiondeprojetagile.dto.responses.ProjetResponse;
 import ma.gestion.gestiondeprojetagile.entity.Projet;
 import ma.gestion.gestiondeprojetagile.mapper.Mapper;
 import ma.gestion.gestiondeprojetagile.repository.ProjetRepository;

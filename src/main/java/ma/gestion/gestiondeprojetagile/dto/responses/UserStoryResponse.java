@@ -1,4 +1,4 @@
-package ma.gestion.gestiondeprojetagile.dto.responces;
+package ma.gestion.gestiondeprojetagile.dto.responses;
 
 import ma.gestion.gestiondeprojetagile.enums.MoSCoW;
 import ma.gestion.gestiondeprojetagile.enums.Statut;

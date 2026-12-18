@@ -3,7 +3,7 @@ package ma.gestion.gestiondeprojetagile.service.impl;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import ma.gestion.gestiondeprojetagile.dto.requests.UserStoryRequest;
-import ma.gestion.gestiondeprojetagile.dto.responces.UserStoryResponse;
+import ma.gestion.gestiondeprojetagile.dto.responses.UserStoryResponse;
 import ma.gestion.gestiondeprojetagile.entity.*;
 import ma.gestion.gestiondeprojetagile.enums.MoSCoW;
 import ma.gestion.gestiondeprojetagile.enums.Statut;

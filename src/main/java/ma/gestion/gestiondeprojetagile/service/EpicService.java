@@ -1,7 +1,7 @@
 package ma.gestion.gestiondeprojetagile.service;
 
 import ma.gestion.gestiondeprojetagile.dto.requests.EpicRequest;
-import ma.gestion.gestiondeprojetagile.dto.responces.EpicResponse;
+import ma.gestion.gestiondeprojetagile.dto.responses.EpicResponse;
 
 import java.util.List;
 
