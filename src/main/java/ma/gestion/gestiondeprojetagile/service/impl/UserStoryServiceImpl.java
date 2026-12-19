@@ -22,6 +22,7 @@ public class UserStoryServiceImpl implements UserStoryService {
     private final UserStoryRepository storyRepository;
     private final EpicRepository epicRepository;
     private final ProductBacklogRepository backlogRepository;
+    private final TaskRepository taskRepository;
     private final Mapper mapper;
 
     // Règles métier : Epic par défaut si aucun Epic choisi ; statut TO_DO par défaut (Builder)
@@ -103,7 +104,10 @@ public class UserStoryServiceImpl implements UserStoryService {
 
     @Override @Transactional
     public void delete(Long id) {
-        storyRepository.delete(findEntity(id));
+        UserStory story = findEntity(id);
+        // Les tâches d'une story supprimée sont supprimées avec elle
+        taskRepository.deleteAll(taskRepository.findByUserStoryId(id));
+        storyRepository.delete(story);
         log.info("User Story supprimée : id={}", id);
     }
 
