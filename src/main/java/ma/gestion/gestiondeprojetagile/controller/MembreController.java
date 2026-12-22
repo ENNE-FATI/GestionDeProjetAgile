@@ -12,31 +12,59 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-@RestController @RequestMapping("/api/projets/{projetId}/membres") @RequiredArgsConstructor
+@RestController
+@RequestMapping("/api/projets/{projetId}/membres")
+@RequiredArgsConstructor
 public class MembreController {
 
     private final MembreService service;
 
     @PostMapping
-    public ResponseEntity<MembreResponse> affecter(@PathVariable Long projetId,
-                                                   @Valid @RequestBody MembreRequest req) {
-        return ResponseEntity.status(HttpStatus.CREATED).body(service.affecter(projetId, req));
+    public ResponseEntity<MembreResponse> affecter(
+            @PathVariable Long projetId,
+            @Valid @RequestBody MembreRequest req) {
+
+        MembreResponse response = service.affecter(projetId, req);
+
+        return ResponseEntity
+                .status(HttpStatus.CREATED)
+                .body(response);
     }
 
     @GetMapping
-    public List<MembreResponse> findByProjet(@PathVariable Long projetId) {
-        return service.findByProjet(projetId);
+    public ResponseEntity<List<MembreResponse>> findByProjet(
+            @PathVariable Long projetId) {
+
+        List<MembreResponse> response = service.findByProjet(projetId);
+
+        return ResponseEntity
+                .status(HttpStatus.OK)
+                .body(response);
     }
 
     @PutMapping("/{userId}/role")
-    public MembreResponse changerRole(@PathVariable Long projetId, @PathVariable Long userId,
-                                      @Valid @RequestBody RoleRequest req) {
-        return service.changerRole(projetId, userId, req.role());
+    public ResponseEntity<MembreResponse> changerRole(
+            @PathVariable Long projetId,
+            @PathVariable Long userId,
+            @Valid @RequestBody RoleRequest req) {
+
+        MembreResponse response =
+                service.changerRole(projetId, userId, req.role());
+
+        return ResponseEntity
+                .status(HttpStatus.OK)
+                .body(response);
     }
 
     @DeleteMapping("/{userId}")
-    public ResponseEntity<Void> retirer(@PathVariable Long projetId, @PathVariable Long userId) {
+    public ResponseEntity<Void> retirer(
+            @PathVariable Long projetId,
+            @PathVariable Long userId) {
+
         service.retirer(projetId, userId);
-        return ResponseEntity.noContent().build();
+
+        return ResponseEntity
+                .status(HttpStatus.NO_CONTENT)
+                .build();
     }
 }

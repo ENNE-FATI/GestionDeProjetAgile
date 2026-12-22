@@ -13,39 +13,78 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-@RestController @RequestMapping("/api") @RequiredArgsConstructor
+@RestController
+@RequestMapping("/api")
+@RequiredArgsConstructor
 public class TaskController {
 
     private final TaskService service;
 
     @PostMapping("/tasks")
-    public ResponseEntity<TaskResponse> create(@Valid @RequestBody TaskRequest req) {
-        return ResponseEntity.status(HttpStatus.CREATED).body(service.create(req));
+    public ResponseEntity<TaskResponse> create(
+            @Valid @RequestBody TaskRequest req) {
+
+        TaskResponse response = service.create(req);
+
+        return ResponseEntity
+                .status(HttpStatus.CREATED)
+                .body(response);
     }
 
     @GetMapping("/tasks/{id}")
-    public TaskResponse findById(@PathVariable Long id) {
-        return service.findById(id);
+    public ResponseEntity<TaskResponse> findById(
+            @PathVariable Long id) {
+
+        TaskResponse response = service.findById(id);
+
+        return ResponseEntity
+                .status(HttpStatus.OK)
+                .body(response);
     }
 
     @GetMapping("/user-stories/{userStoryId}/tasks")
-    public List<TaskResponse> findByUserStory(@PathVariable Long userStoryId) {
-        return service.findByUserStory(userStoryId);
+    public ResponseEntity<List<TaskResponse>> findByUserStory(
+            @PathVariable Long userStoryId) {
+
+        List<TaskResponse> response =
+                service.findByUserStory(userStoryId);
+
+        return ResponseEntity
+                .status(HttpStatus.OK)
+                .body(response);
     }
 
     @PatchMapping("/tasks/{id}/statut")
-    public TaskResponse changeStatut(@PathVariable Long id, @Valid @RequestBody StatutRequest req) {
-        return service.changeStatut(id, req.statut());
+    public ResponseEntity<TaskResponse> changeStatut(
+            @PathVariable Long id,
+            @Valid @RequestBody StatutRequest req) {
+
+        TaskResponse response = service.changeStatut(id, req.statut());
+
+        return ResponseEntity
+                .status(HttpStatus.OK)
+                .body(response);
     }
 
     @PatchMapping("/tasks/{id}/assignation")
-    public TaskResponse assigner(@PathVariable Long id, @Valid @RequestBody AssignationRequest req) {
-        return service.assigner(id, req.userId());
+    public ResponseEntity<TaskResponse> assigner(
+            @PathVariable Long id,
+            @Valid @RequestBody AssignationRequest req) {
+
+        TaskResponse response = service.assigner(id, req.userId());
+
+        return ResponseEntity
+                .status(HttpStatus.OK)
+                .body(response);
     }
 
     @DeleteMapping("/tasks/{id}")
     public ResponseEntity<Void> delete(@PathVariable Long id) {
+
         service.delete(id);
-        return ResponseEntity.noContent().build();
+
+        return ResponseEntity
+                .status(HttpStatus.NO_CONTENT)
+                .build();
     }
 }

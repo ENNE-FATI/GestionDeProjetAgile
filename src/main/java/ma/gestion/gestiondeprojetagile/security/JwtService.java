@@ -12,10 +12,10 @@ import java.util.Date;
 @Service
 public class JwtService {
 
-    @Value("${app.jwt.secret}")
+    @Value("${app.jwt.secret:jfjw8shHXrsehTAYrJkU9Xm5aIEHypUKOtYwLjN2zR8=}")
     private String secret;
 
-    @Value("${app.jwt.expiration}")
+    @Value("${app.jwt.expiration:3600000}")
     private long expiration;
 
     private SecretKey getSigningKey() {
